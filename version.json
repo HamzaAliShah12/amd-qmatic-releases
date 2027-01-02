@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/HamzaAliShah12/amd-qmatic-releases/releases/download/v1.0.1/AMD-Qmatic-v1.0.1.apk",
+  "changelog": [
+    "Fixed Type-C handsfree/earphones and non-printer USB devices triggering the Android USB chooser popup",
+    "Stopped blocking alerts and system print dialogs when issuing tokens without a connected printer (replaced with non-blocking toast)",
+    "Added Just-In-Time (JIT) runtime permission explanation dialogs and Open App Settings recovery for Bluetooth and APK updater"
+  ]
+}
